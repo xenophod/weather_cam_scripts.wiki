@@ -4,3 +4,6 @@ This repo is just a collection of scripts I've created that use various tools su
 ![Example](https://xenophod.org/image.jpg)
 
 All of this is specific to my environment. Your experience using these scripts and tools will probably be different from mine.
+Here's a collection of time lapse videos created using these scripts:
+https://www.youtube.com/playlist?list=PLGd2p7AZNY21sSwjDU0DAd5ZeTBU_k9Zg
+
